@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>OUD ÉLYSIAN – Perfumes Árabes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <nav class="nav">
+
+    <div class="header-icons">
+
+      <!-- BUSCADOR -->
+      <div class="icon search">
+        <input type="text" id="search-input" placeholder="Buscar…">
+        <svg viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="16.5" y1="16.5" x2="22" y2="22"></line>
+        </svg>
+      </div>
+
+      <!-- ÁREA PERSONAL -->
+      <a href="#" class="icon user" id="user-icon">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4 20c0-4 4-6 8-6s8 2 8 6"></path>
+        </svg>
+      </a>
+
+      <!-- CARRITO -->
+      <a href="carrito.html" class="icon cart">
+        <svg viewBox="0 0 24 24">
+          <path d="M6 6h15l-1.5 9h-12z"></path>
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="18" cy="21" r="1"></circle>
+        </svg>
+        <span class="cart-badge"></span>
+      </a>
+
+    </div>
+
+    <a href="index.html" class="logo">OUD ÉLYSIAN</a>
+     <ul class="menu">
+
+      <li class="menu-item">
+        <a href="#">Colección</a>
+        <ul class="dropdown">
+          <li><a href="perfume.html?producto=vainilla">Vainilla</a></li>
+          <li><a href="perfume.html?producto=oud">Oud</a></li>
+          <li><a href="perfume.html?producto=rosa">Rosa</a></li>
+          <li><a href="perfume.html?producto=ambar">Ámbar</a></li>
+        </ul>
+      </li>
+
+      <li class="menu-item">
+  <a href="#historia">Historia</a>
+  <ul class="dropdown">
+    <li><a href="#historia-origen">Origen</a></li>
+    <li><a href="#historia-esencia">Nuestra esencia</a></li>
+    <li><a href="#historia-inspiracion">Inspiración árabe</a></li>
+    <li><a href="#historia-filosofia">Filosofía de marca</a></li>
+  </ul>
+</li>
+
+
+
+      <li class="menu-item">
+  <a href="#contacto">Contacto</a>
+  <ul class="dropdown">
+  <li><a href="#contacto">Ayuda & Soporte</a></li>
+  <li><a href="#contacto">Preguntas frecuentes</a></li>
+  <li><a href="#contacto">Seguimiento de pedidos</a></li>
+  <li><a href="#contacto">Devoluciones</a></li>
+</ul>
+
+    </ul>
+
+  </nav>
+</header>
+
+
+
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="imagenes/Brown and White Modern Simple Minimalist Elegant Bold Parfume Coming Soon Video (4).mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>Perfumes Árabes de Lujo</h1>
+    <p>Esencias profundas. Elegancia eterna.</p>
+    <a href="#coleccion" class="hero-btn">Descubrir colección</a>
+  </div>
+</section>
+
+<section class="slider-section" id="coleccion">
+  <div class="slider-wrapper">
+
+    <button class="slider-btn left">‹</button>
+
+    <div class="slider">
+      <div class="slide">
+        <a href="perfume.html?producto=vainilla">
+          <img src="imagenes/florvainillafondo.jpg"></img>
+          <div class="video-overlay"><span>Vainilla</span></div>
+        </a>
+      </div>
+
+      <div class="slide">
+        <a href="perfume.html?producto=oud">
+          <img src="imagenes/aguafondooud.jpg"></img>
+          <div class="video-overlay"><span>Oud</span></div>
+        </a>
+      </div>
+
+      <div class="slide">
+        <a href="perfume.html?producto=rosa">
+          <img src="imagenes/rosasfondo.jpg"></img>
+          <div class="video-overlay"><span>Rosa</span></div>
+        </a>
+      </div>
+
+      <div class="slide">
+        <a href="perfume.html?producto=ambar">
+          <img src="imagenes/grancañonfondo.jpg"></img>
+          <div class="video-overlay"><span>Ámbar</span></div>
+        </a>
+      </div>
+    </div>
+
+    <button class="slider-btn right">›</button>
+
+  </div>
+</section>
+
+<section class="spray-section" id="sprays">
+  <h2 class="spray-title">Nuevos sprays corporales</h2>
+
+  <div class="spray-row">
+
+    <div class="spray-card">
+  <img src="imagenes/VERDESINFONDO.png" class="spray-image" alt="Spray Oud">
+
+  <div class="spray-info">
+    <h3>Spray Oud</h3>
+    <button
+      class="add-spray"
+      data-id="spray-oud"
+      data-name="Spray Oud"
+      data-price="45"
+      data-image="imagenes/VERDESINFONDO.png">
+      Añadir a la bolsa
+    </button>
+  </div>
+</div>
+
+
+
+    <div class="spray-card">
+  <img src="imagenes/GRANATESINFONDO.png" class="spray-image" alt="Spray Vainilla">
+
+  <div class="spray-info">
+    <h3>Spray Vainilla</h3>
+    <button
+      class="add-spray"
+      data-id="spray-vainilla"
+      data-name="Spray Vainilla"
+      data-price="42"
+      data-image="imagenes/GRANATESINFONDO.png">
+      Añadir a la bolsa
+    </button>
+  </div>
+</div>
+
+
+    <div class="spray-card">
+  <img src="imagenes/DORADOSINFONDO.png" class="spray-image" alt="Spray Rosa">
+
+  <div class="spray-info">
+    <h3>Spray Rosa</h3>
+    <button
+      class="add-spray"
+      data-id="spray-rosa"
+      data-name="Spray Rosa"
+      data-price="44"
+      data-image="imagenes/DORADOSINFONDO.png">
+      Añadir a la bolsa
+    </button>
+  </div>
+</div>
+
+
+    <div class="spray-card">
+  <img src="imagenes/GRISSINFONDO.png" class="spray-image" alt="Spray Ámbar">
+
+  <div class="spray-info">
+    <h3>Spray Ámbar</h3>
+    <button
+      class="add-spray"
+      data-id="spray-ambar"
+      data-name="Spray Ámbar"
+      data-price="46"
+      data-image="imagenes/GRISSINFONDO.png">
+      Añadir a la bolsa
+    </button>
+  </div>
+</div>
+
+
+  </div>
+</section>
+
+
+<script>
+  const slider = document.querySelector('.slider');
+  document.querySelector('.slider-btn.right').onclick = () => slider.scrollLeft += 544;
+  document.querySelector('.slider-btn.left').onclick = () => slider.scrollLeft -= 544;
+</script>
+
+
+
+<div class="auth-modal hidden" id="auth-modal">
+  <div class="auth-box">
+
+    <!-- LOGIN -->
+    <div id="login-box">
+      <h2>Iniciar sesión</h2>
+
+      <input type="text" id="login-user" placeholder="Usuario">
+      <input type="password" id="login-pass" placeholder="Contraseña">
+
+      <button id="login-btn" class="hero-btn">Entrar</button>
+
+      <p class="auth-link" id="forgot-pass">¿Has olvidado tu contraseña?</p>
+      <p class="auth-link" id="go-register">Crear nueva cuenta</p>
+    </div>
+
+    <!-- REGISTRO -->
+    <div id="register-box" class="hidden">
+      <h2>Crear cuenta</h2>
+
+      <input type="text" id="reg-name" placeholder="Nombre">
+      <input type="text" id="reg-surname" placeholder="Apellidos">
+      <input type="date" id="reg-birth">
+      <input type="password" id="reg-pass" placeholder="Contraseña">
+      <input type="password" id="reg-pass-repeat" placeholder="Repetir contraseña">
+
+      <button id="register-btn" class="hero-btn">Registrarse</button>
+
+      <p class="auth-link" id="go-login">Volver a iniciar sesión</p>
+    </div>
+
+  </div>
+</div>
+
+<section class="history-section" id="historia">
+
+  <h2 class="history-title">Nuestra historia</h2>
+
+  <!-- BLOQUE 1 -->
+  <div class="history-block" id="historia-origen">
+    <div class="history-text">
+      <h3>Origen</h3>
+      <p>
+        OUD ÉLYSIAN nace de la admiración por la perfumería árabe y su legado
+        milenario. Inspirados en rituales ancestrales y materias primas nobles,
+        reinterpretamos esta tradición desde una mirada contemporánea.
+      </p>
+    </div>
+    <div class="history-image">
+      <img src="imagenes/origenPerfume.jpg" alt="Origen de la marca">
+    </div>
+  </div>
+
+  <!-- BLOQUE 2 -->
+  <div class="history-block reverse" id="historia-esencia">
+    <div class="history-text">
+      <h3>Nuestra esencia</h3>
+      <p>
+        Cada fragancia es una expresión de carácter, profundidad y elegancia
+        atemporal. No seguimos tendencias: creamos aromas que dejan huella y
+        se convierten en parte de quien los lleva.
+      </p>
+    </div>
+    <div class="history-image">
+      <img src="imagenes/esenciaPerfume.jpg" alt="Esencia de la marca">
+    </div>
+  </div>
+
+  <!-- BLOQUE 3 -->
+  <div class="history-block" id="historia-inspiracion">
+    <div class="history-text">
+      <h3>Inspiración árabe</h3>
+      <p>
+        Nos inspiramos en la cultura, la arquitectura y el arte oriental.
+        Ingredientes como el oud, el ámbar y las resinas naturales forman
+        parte de nuestra identidad olfativa.
+      </p>
+    </div>
+    <div class="history-image">
+      <img src="imagenes/inspiracionPerfume.jpg" alt="Inspiración árabe">
+    </div>
+  </div>
+
+  <!-- BLOQUE 4 -->
+  <div class="history-block reverse" id="historia-filosofia">
+    <div class="history-text">
+      <h3>Filosofía de marca</h3>
+      <p>
+        OUD ÉLYSIAN no es solo un perfume. Es identidad, presencia y memoria.
+        Creamos para quienes buscan diferenciarse a través de aromas con alma
+        y personalidad.
+      </p>
+    </div>
+    <div class="history-image">
+      <img src="imagenes/nuestraHistoria.jpg" alt="Filosofía de marca">
+    </div>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <p>© 2026 OUD ÉLYSIAN</p>
+</footer>
+<script src="main.js" defer></script>
+<script src="search.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfume – OUD ÉLYSIAN</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">OUD ÉLYSIAN</a>
+
+  <div class="header-icons">
+
+  <div class="icon cart">
+  <a href="carrito.html" class="icon cart">
+  <svg viewBox="0 0 24 24">
+    <path d="M6 6h15l-1.5 9h-12z"></path>
+    <circle cx="9" cy="21" r="1"></circle>
+    <circle cx="18" cy="21" r="1"></circle>
+  </svg>
+  <span class="cart-badge"></span>
+</a>
+
+</div>
+
+<a href="#" class="icon user" id="user-icon">
+  <svg viewBox="0 0 24 24">
+    <circle cx="12" cy="8" r="4"></circle>
+    <path d="M4 20c0-4 4-6 8-6s8 2 8 6"></path>
+  </svg>
+</a>
+
+</div>
+
+</header>
+
+<section class="product-page">
+  <div class="product-layout">
+
+    <div class="product-image">
+      <img id="product-image" src="" alt="">
+    </div>
+
+    <div class="product-panel">
+      <div class="product-header">
+        <h1 id="product-title"></h1>
+        <span class="price" id="product-price"></span>
+      </div>
+
+      <p class="subtitle" id="product-subtitle"></p>
+      <span class="tag" id="product-tag"></span>
+
+      <p class="description" id="product-desc-1"></p>
+      <p class="description" id="product-desc-2"></p>
+
+      <div class="buy-box">
+        <div class="quantity">
+          <button id="minus">−</button>
+          <span id="qty">1</span>
+          <button id="plus">+</button>
+        </div>
+
+        <button class="add-cart">Añadir a la bolsa</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="perfume.js" defer></script>
+<script src="main.js" defer></script>
+<div class="auth-modal hidden" id="auth-modal">
+  <div class="auth-box">
+
+    <!-- LOGIN -->
+    <div id="login-box">
+      <h2>Iniciar sesión</h2>
+
+      <input type="text" id="login-user" placeholder="Usuario">
+      <input type="password" id="login-pass" placeholder="Contraseña">
+
+      <button id="login-btn" class="hero-btn">Entrar</button>
+
+      <p class="auth-link" id="forgot-pass">¿Has olvidado tu contraseña?</p>
+      <p class="auth-link" id="go-register">Crear nueva cuenta</p>
+    </div>
+
+    <!-- REGISTRO -->
+    <div id="register-box" class="hidden">
+      <h2>Crear cuenta</h2>
+
+      <input type="text" id="reg-name" placeholder="Nombre">
+      <input type="text" id="reg-surname" placeholder="Apellidos">
+      <input type="date" id="reg-birth">
+      <input type="password" id="reg-pass" placeholder="Contraseña">
+      <input type="password" id="reg-pass-repeat" placeholder="Repetir contraseña">
+
+      <button id="register-btn" class="hero-btn">Registrarse</button>
+
+      <p class="auth-link" id="go-login">Volver a iniciar sesión</p>
+    </div>
+
+  </div>
+</div>
+<script src="main.js" defer></script>
+<script src="search.js" defer></script>
+
+</body>
+</html>
